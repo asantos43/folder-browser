@@ -8,6 +8,7 @@ What came from WSNP Viewer 0.1.0 is in [`docs/WSNP-VIEWER-HISTORY.md`](docs/WSNP
 
 ## [Unreleased]
 
+- **Project instructions:** `CLAUDE.md` (and `AGENTS.md`, its link) no longer describes working through the orchestration kit; the merge rules stay.
 - **Related unit tests (`npm run test:changed`):** run only the Vitest tests that import the files changed in the branch or working tree; a global configuration change, or code no test reaches, runs the full suite and says so. The full suite stays required before a pull request and at release.
 
 - **Saved plugin themes (2.7):** restore the selected theme at app startup and when its owner is re-enabled, without opening Settings; preserve unavailable preferences and active previews, with idempotent keyed reconciliation.
